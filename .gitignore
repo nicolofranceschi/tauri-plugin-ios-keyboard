@@ -1,0 +1,30 @@
+# Rust
+target/
+Cargo.lock
+
+# Node
+node_modules/
+dist-js/
+guest-js/dist/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# macOS
+.DS_Store
+
+# iOS
+.swiftpm/
+*.xcworkspace
+xcuserdata/
+
+# Build artifacts
+.tauri/
+*.a
+*.so
+*.dylib
+*.dll
