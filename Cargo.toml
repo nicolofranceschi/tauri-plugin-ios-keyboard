@@ -1,6 +1,6 @@
 [package]
 name = "tauri-plugin-ios-keyboard"
-version = "0.1.0"
+version = "0.1.1"
 authors = ["PineApp S.r.l <support@pineapp.it>"]
 description = "Tauri plugin for iOS keyboard event handling and management"
 repository = "https://github.com/pineapp/tauri-plugin-ios-keyboard"
